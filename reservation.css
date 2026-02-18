@@ -1,0 +1,159 @@
+/* --- עיצוב כרטיס ההזמנה בלבד --- */
+.reservation-card {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 50px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    max-width: 950px;
+    margin: 20px auto; 
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #8B5A2B;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.res-title {
+    font-weight: 800;
+    color: #2c1b10;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.title-separator {
+    width: 60px;
+    height: 4px;
+    background-color: #8B5A2B;
+    margin: 0 auto 35px;
+    border: none;
+    opacity: 1;
+}
+
+.info-label {
+    font-weight: bold;
+    color: #2c1b10;
+    font-size: 16px;
+    margin-bottom: 8px;
+    display: block;
+    text-align: right;
+}
+
+.res-subtitle {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* שדות קלט (סגנון samar-input) */
+.res-input {
+    background-color: #fff !important;
+    border: 1px solid #ddd !important;
+    border-radius: 6px !important;
+    padding: 12px 15px !important;
+    font-size: 15px;
+    color: #333;
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.res-input:focus {
+    box-shadow: 0 0 0 3px rgba(166, 124, 82, 0.4) !important;
+    outline: none;
+}
+
+.selection-row {
+    display: flex;
+    gap: 20px;
+}
+
+.select-group {
+    flex: 1;
+}
+
+/* כפתור (סגנון samar-submit-btn) */
+.find-table-btn {
+    background-color: #D4B996 !important;
+    color: #2c1b10 !important; 
+    font-weight: bold !important;
+    border: none !important;
+    padding: 14px 40px !important;
+    border-radius: 6px !important;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.find-table-btn:hover {
+    background-color: #8B5A2B !important;
+    color: white !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* ריבועי בחירה */
+.slots-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.time-slot {
+    background: #ffffff;
+    border: 1px solid #e2e2e2;
+    border-radius: 15px;
+    padding: 20px;
+    width: 150px;
+    height: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.time-slot i { color: #8B5A2B; }
+
+.location-option input[type="radio"] { display: none; }
+.location-option input[type="radio"]:checked + .time-slot {
+    border-color: #2c1b10;
+    background-color: #f5e6d3;
+}
+
+.time-slot.recommended {
+    border: 2px solid #8B5A2B;
+    position: relative;
+}
+
+.ribbon {
+    position: absolute;
+    top: -10px;
+    background: #8B5A2B;
+    color: white;
+    font-size: 11px;
+    padding: 3px 12px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.btn-select-slot {
+    font-size: 13px;
+    background: #f0f0f0;
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+
+/* הצגה והסתרה */
+.suggestions-hidden { display: none; }
+.suggestions-visible { display: block; }
+
+@media (max-width: 768px) {
+    .selection-row { flex-direction: column; gap: 10px; }
+    .reservation-card { padding: 30px 15px; width: 95%; }
+}

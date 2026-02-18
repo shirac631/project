@@ -1,0 +1,133 @@
+
+.main {
+    flex: 3;
+    padding: 30px;
+}
+
+.sidebar {
+    flex: 1;
+    padding: 25px;
+    text-align: center;
+    color: #8B5A2B;
+}
+
+.main-title {
+    color: #8B5A2B;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.about-us {
+    text-align: center;
+    color: #5d3a1a;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.image-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.img {
+    width: 180px;
+    height: 180px;
+    border-radius: 15px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.img:hover { transform: scale(1.05); }
+
+.hh-deals { list-style: none; padding: 0; margin-top: 15px; }
+
+@media (max-width: 768px) {
+    
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 10px;
+        gap: 15px;
+    }
+
+    .logo-image {
+        max-width: 110px; 
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .user-greeting {
+        font-size: 16px; 
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .slogan h3 {
+        font-size: 20px;
+        margin: 0;
+    }
+
+    .nav {
+        display: flex;
+        flex-wrap: wrap; 
+        justify-content: center;
+        padding: 10px 5px;
+        gap: 5px;
+    }
+
+    .nav-links {
+        font-size: 15px;
+        padding: 8px 5px;
+        flex: 1 1 45%; 
+        text-align: center;
+        border: 1px solid rgba(0,0,0,0.05); 
+    }
+
+    .nav-links.left-link {
+        margin-left: 0;
+        flex: 1 1 95%;
+    }
+
+    .content-wrapper {
+        flex-direction: column;
+    }
+
+    .main, .sidebar {
+        width: 100%;
+        padding: 20px 15px;
+        box-sizing: border-box; 
+    }
+
+    .main-title {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .about-us {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .image-gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .img {
+        width: 45%;
+        height: 140px; 
+        max-width: 180px;
+    }
+
+    .footer {
+        padding: 25px 10px;
+        font-size: 14px;
+        text-align: center;
+        width: 100%;
+    }
+}

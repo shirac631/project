@@ -1,0 +1,132 @@
+
+.culture-section {
+    padding: 20px 0;
+}
+
+.culture-main-title {
+    color: #2c1b10;
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.culture-subtitle {
+    color: #8B5A2B;
+    font-size: 1.2rem;
+    margin-bottom: 45px;
+}
+
+.value-card {
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 20px;
+    padding: 35px;
+    border: 1px solid #8B5A2B;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    height: 100%;
+}
+
+.value-card:hover {
+    transform: translateY(-10px);
+    background: white;
+    box-shadow: 0 15px 30px rgba(139, 90, 43, 0.15);
+}
+
+.value-card i {
+    font-size: 2.5rem;
+    color: #8B5A2B;
+    margin-bottom: 20px;
+}
+
+.value-card h5 {
+    font-weight: bold;
+    color: #2c1b10;
+    margin-bottom: 15px;
+}
+
+.cta-text {
+    margin-top: 30px;
+    margin-bottom: 25px;
+    color: #2c1b10;
+    font-weight: bold;
+}
+
+.join-us-btn {
+    background-color: #8B5A2B;
+    color: white !important;
+    padding: 18px 55px;
+    border-radius: 50px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    border: none;
+    box-shadow: 0 8px 20px rgba(139, 90, 43, 0.3);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.join-us-btn:hover {
+    background-color: #5d3a1a;
+    transform: scale(1.05);
+}
+
+#formSection {
+    display: none;
+    opacity: 0;
+    margin-top: 50px;
+}
+
+#formSection.visible {
+    display: block;
+    animation: fadeInSlideUp 0.8s forwards;
+}
+
+@keyframes fadeInSlideUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.login-container-box {
+    border: 2px solid #8B5A2B;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 650px;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.form-title {
+    color: #2c1b10;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.custom-input {
+    border-radius: 12px !important;
+    border: 1px solid #8B5A2B !important;
+    padding: 12px 15px !important;
+}
+
+.login-btn-custom {
+    background-color: #8B5A2B !important;
+    color: white !important;
+    border-radius: 12px !important;
+    font-weight: bold !important;
+    padding: 16px !important;
+    font-size: 1.1rem;
+    border: none;
+    margin-top: 10px;
+}
+
+.back-link {
+    color: #8B5A2B;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .culture-main-title { font-size: 2rem; }
+    .value-card { padding: 20px; }
+}
